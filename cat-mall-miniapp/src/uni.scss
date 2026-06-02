@@ -1,0 +1,57 @@
+@import 'uview-plus/theme.scss';
+
+/* 主色调 */
+$primary-color: #FF6034;
+$primary-light: #FF8A6A;
+$primary-dark: #E54A20;
+
+/* 文本颜色 */
+$text-primary: #333333;
+$text-secondary: #666666;
+$text-light: #999999;
+
+/* 背景色 */
+$bg-color: #F5F5F5;
+$bg-white: #FFFFFF;
+
+/* 边框 */
+$border-color: #EEEEEE;
+
+/* 通用间距 */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+
+/* 圆角 */
+$radius-sm: 8rpx;
+$radius-md: 16rpx;
+$radius-lg: 24rpx;
+
+/* 字体大小 */
+$font-xs: 22rpx;
+$font-sm: 26rpx;
+$font-md: 28rpx;
+$font-lg: 32rpx;
+$font-xl: 36rpx;
+
+/* 阴影 */
+$shadow-sm: 0 2rpx 8rpx rgba(0,0,0,0.04);
+$shadow-md: 0 4rpx 16rpx rgba(0,0,0,0.06);
+$shadow-lg: 0 8rpx 32rpx rgba(0,0,0,0.08);
+
+/* 渐变 */
+$gradient-primary: linear-gradient(135deg, #FF6034, #FF8A6A);
+
+/* 毛玻璃 */
+$glass-bg: rgba(255,255,255,0.15);
+
+/* 区块 */
+$section-gap: 20rpx;
+$section-margin: 0 24rpx;
+$section-radius: 20rpx;
+
+/* uView 主题覆盖 */
+$u-primary: #FF6034;
+$u-primary-light: #FF8A6A;
+$u-primary-dark: #E54A20;
